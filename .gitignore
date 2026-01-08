@@ -1,0 +1,7 @@
+.obsidian/
+Private/
+secrets/
+*.env
+*.key
+*.pem
+*.token
