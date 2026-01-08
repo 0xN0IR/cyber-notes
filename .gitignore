@@ -5,3 +5,6 @@ secrets/
 *.key
 *.pem
 *.token
+*.canvas
+*.base
+Welcome.md
